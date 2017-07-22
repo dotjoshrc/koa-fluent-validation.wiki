@@ -1,4 +1,3 @@
-# Validators
 Validators are methods that validate the incoming value structure from the body, params, or query *before* and/or *after* the validators are called.
 
 **Example:**
