@@ -1,4 +1,4 @@
-# Koa Context Functions/Properties
+# Koa Context Functions and Properties
 Each context function is added to the Koa 2 context and is available in routes and middleware for any request.
 
 * A bodyparser is **required** to use `validateBody()`. If you aren't using one, I suggest using [koa-bodyparser](https://github.com/koajs/bodyparser).
