@@ -5,7 +5,7 @@ Each context function is added to the Koa 2 context and is available in routes a
 
 * A router is **required** to use `validateParams()`. If you aren't using one, I suggest using [koa-router](https://github.com/alexmingoia/koa-router).
 
-## validateBody(validatorSetup: Object, filterSetup: Object)
+### #validateBody(validatorSetup: Object, filterSetup: Object)
 Validates the incoming body based on the structure and validators given.
 
 ```js
@@ -14,7 +14,7 @@ ctx.validateBody({
 });
 ```
 
-## validateParams(validatorSetup: Object, filterSetup: Object)
+### #validateParams(validatorSetup: Object, filterSetup: Object)
 Validates the incoming parameters based on the structure and validators given.
 
 ```js
@@ -23,7 +23,7 @@ ctx.validateParams({
 });
 ```
 
-## validateQuery(validatorSetup: Object, filterSetup: Object)
+### #validateQuery(validatorSetup: Object, filterSetup: Object)
 Validates the incoming query string values based on the structure and validators given.
 
 ```js
@@ -32,7 +32,7 @@ ctx.validateQuery({
 });
 ```
 
-## validationErrors
+### #validationErrors: Object
 This is a variable that is set in the event of a failed validation. It is an object that contains keys and messages for the values that failed validation.
 
 **Example**
