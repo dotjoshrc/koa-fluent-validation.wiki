@@ -35,9 +35,12 @@ ctx.validateQuery({
 ### #validationErrors: Object
 This is a variable that is set in the event of a failed validation. It is an object that contains keys and messages for the values that failed validation.
 
-**Example**
+In the example below there is a top level property and an example of a response if an object of address and line1 is required.
+
+**Example JSON Response:**
 ```js
 {
-    firstName: 'Value is required.'
+    "firstName": "Value is required.",
+    "address.line1": "Value is required."
 }
 ```
