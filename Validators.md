@@ -94,3 +94,9 @@ The value should be a valid URL. See [validator](https://github.com/chriso/valid
 
 ### #contains(seed: string)
 The value should contain `seed`.
+
+### #min(num: number[, strict: boolean])
+The value should be >= num.
+
+### #max(num: number[, strict: boolean])
+The value should be <= num.
