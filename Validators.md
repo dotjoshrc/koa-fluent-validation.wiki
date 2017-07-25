@@ -54,16 +54,16 @@ See [validator](https://github.com/chriso/validator.js) for `options`.
 ### #uuid([version: number])
 The value should be a UUID. The `version` defaults to 4.
 
-### #number()
+### #number([strict: boolean])
 The value should be a number.
 
-### #float([options: Object])
+### #float([strict: boolean, options: Object])
 The value should be a float. See [validator](https://github.com/chriso/validator.js) for `options`.
 
 ### #currency([options])
 The value should be currency. See [validator](https://github.com/chriso/validator.js) for `options`.
 
-### #int([options])
+### #int([strict: boolean, options: Object])
 The value should be an int. See [validator](https://github.com/chriso/validator.js) for `options`.
 
 ### #length(min: number[, max: number])
