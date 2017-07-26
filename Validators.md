@@ -100,3 +100,8 @@ The value should be >= num.
 
 ### #max(num: number[, strict: boolean])
 The value should be <= num.
+
+### #mobilePhone([locale: string])
+The value should be a valid phone number for the locale. Default for `locale` is 'en-US'.
+
+See [validator](https://github.com/chriso/validator.js) for more usage and `locale`.
