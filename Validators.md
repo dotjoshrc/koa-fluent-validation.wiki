@@ -105,3 +105,8 @@ The value should be <= num.
 The value should be a valid phone number for the locale. Default for `locale` is 'en-US'.
 
 See [validator](https://github.com/chriso/validator.js) for more usage and `locale`.
+
+### #ipAddress([version: number])
+The value should be a valid IP address. Version is `4` or `6`.
+
+See [validator](https://github.com/chriso/validator.js) for more usage.
