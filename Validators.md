@@ -110,3 +110,6 @@ See [validator](https://github.com/chriso/validator.js) for more usage and `loca
 The value should be a valid IP address. Version is `4` or `6`.
 
 See [validator](https://github.com/chriso/validator.js) for more usage.
+
+### #test(regex: RegExp)
+The value should pass a `test` on the regex specified.
