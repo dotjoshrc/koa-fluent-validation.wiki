@@ -31,6 +31,15 @@ ctx.validateQuery({
 });
 ```
 
+### #validateHeaders(validatorSetup: Object, filterSetup: Object)
+Validates the incoming header values based on the structure and validators given.
+
+```js
+ctx.validateHeaders({
+    'x-my-token': v().required().uuid()
+});
+```
+
 ### #validationErrors: Object
 This is a variable that is set in the event of a failed validation. It is an object that contains keys and messages for the values that failed validation.
 
