@@ -45,6 +45,9 @@ ctx.validateBody({
 ### #requiredNotIf(path: string, predicate: Function)
 The opposite of `requiredIf()`.
 
+### #notNull()
+If the value is defined, it ensures that the value is not null.
+
 ### #string()
 The value should be a string.
 
